@@ -1,0 +1,14 @@
+[    8171ms] [LOG] %cWARNING! color: red; background: yellow; font-size: 24px; @ https://app.vwo.com/js/critical-BoPxFF89.js:1
+[    8175ms] [LOG] %cThis section is intended for developers only. Do not enter or paste code that you do not understand. If someone told you to copy and paste something, kindly report this to security@wingify.com. font-size: 18px; @ https://app.vwo.com/js/critical-BoPxFF89.js:1
+[    9048ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://app.vwo.com/login:0
+[   10335ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://app.vwo.com/#/login:0
+[   10340ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://app.vwo.com/#/login:0
+[   10340ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://app.vwo.com/#/login:0
+[   11572ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://app.vwo.com/#/login:0
+[  121899ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://app.vwo.com/plan/prices:0
+[  122669ms] [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('https://app.vwo.com'). @ https://www.youtube.com/s/player/5b27766f/www-widgetapi.vflset/www-widgetapi.js:162
+[  122890ms] [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('https://app.vwo.com'). @ https://www.youtube.com/s/player/5b27766f/www-widgetapi.vflset/www-widgetapi.js:162
+[  123412ms] [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('https://app.vwo.com'). @ https://www.youtube.com/s/player/5b27766f/www-widgetapi.vflset/www-widgetapi.js:162
+[  123648ms] [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('https://app.vwo.com'). @ https://www.youtube.com/s/player/5b27766f/www-widgetapi.vflset/www-widgetapi.js:162
+[  309159ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://app.vwo.com/login:0
+[  389457ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://app.vwo.com/assets/vwoAppInfo.json?v=1782506900072:0

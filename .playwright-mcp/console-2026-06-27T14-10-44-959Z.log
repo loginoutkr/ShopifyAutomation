@@ -1,0 +1,4 @@
+[     495ms] [ERROR] TypeError: Failed to fetch
+    at T (https://sauce-demo.myshopify.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter-de731130.js:3:1371)
+    at w (https://sauce-demo.myshopify.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter-de731130.js:3:1319)
+    at D (https://sauce-demo.myshopify.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter-de731130.js:3:1739) @ https://sauce-demo.myshopify.com/cdn/shopifycloud/storefront/assets/storefront/event_observer_reporter-de731130.js:2

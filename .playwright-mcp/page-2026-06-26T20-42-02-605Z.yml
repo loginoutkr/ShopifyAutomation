@@ -1,0 +1,58 @@
+- generic [ref=e1]:
+  - generic:
+    - main "Setup content"
+  - main "Application main content" [ref=e3]:
+    - generic [ref=e7]:
+      - generic [ref=e10]:
+        - img "Wingify" [ref=e12]
+        - list [ref=e15]:
+          - listitem [ref=e16]:
+            - textbox "Email address" [active] [ref=e18]:
+              - /placeholder: Enter email ID
+          - listitem [ref=e19]:
+            - generic [ref=e20]:
+              - textbox "Password" [ref=e21]:
+                - /placeholder: Enter password
+              - button "Toggle password visibility" [ref=e22] [cursor=pointer]
+          - listitem [ref=e23]:
+            - button "Forgot Password?" [ref=e24] [cursor=pointer]
+          - listitem [ref=e25]:
+            - generic [ref=e28] [cursor=pointer]: Remember me
+          - listitem [ref=e29]:
+            - button "Sign in" [ref=e30] [cursor=pointer]:
+              - generic [ref=e31]: Sign in
+          - listitem [ref=e32]:
+            - heading "Or" [level=6] [ref=e34]
+          - listitem [ref=e36]:
+            - button "Sign in with Google" [ref=e38] [cursor=pointer]:
+              - generic [ref=e41]: Sign in with Google
+          - listitem [ref=e43]:
+            - button "Sign in using SSO" [ref=e44] [cursor=pointer]:
+              - generic [ref=e45]: Sign in using SSO
+          - listitem [ref=e46]:
+            - button "Sign in with Passkey" [ref=e47] [cursor=pointer]:
+              - generic [ref=e48]: Sign in with Passkey
+          - listitem [ref=e49]:
+            - generic [ref=e51]: New to Wingify?
+          - listitem [ref=e53]:
+            - link "Start a FREE TRIAL" [ref=e54] [cursor=pointer]:
+              - /url: https://vwo.com/free-trial/?utm_medium=website&utm_source=login-page&utm_campaign=mof_eg_loginpage
+              - generic [ref=e55]: Start a FREE TRIAL
+          - listitem [ref=e56]:
+            - text: By continuing, you agree to Wingify's
+            - link "Privacy policy" [ref=e57] [cursor=pointer]:
+              - /url: "https://{{$root.VWO_DOMAIN.websiteWingify}}/privacy-policy/?utm_medium=app&utm_source=login-page&utm_campaign=legal_privacy_login"
+            - text: "&"
+            - link "Terms" [ref=e58] [cursor=pointer]:
+              - /url: "https://{{$root.VWO_DOMAIN.websiteWingify}}/terms/?utm_medium=website&utm_source=login-page&utm_campaign=legal_terms_login"
+            - text: .
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - img "Wingify abtasty logo" [ref=e65]
+          - img "Wingify abtasty logo" [ref=e66]
+        - heading "Welcome to Wingify!" [level=1] [ref=e67]
+        - heading "app.vwo.com has transitioned to app.wingify.com" [level=2] [ref=e68]
+        - heading "Your plans, features, and data remain unchanged." [level=2] [ref=e69]
+        - link "Learn More" [ref=e70] [cursor=pointer]:
+          - /url: https://vwo.com/product-updates/vwo-wingify-aligning-our-domain/
+          - generic [ref=e71]: Learn More
